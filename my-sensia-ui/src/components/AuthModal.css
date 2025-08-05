@@ -1,0 +1,103 @@
+/* my-sensia-ui/src/components/AuthModal.css */
+
+/* Overlay for the modal background */
+.modal-overlay {
+  position: fixed; /* Stays in place even when scrolling */
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7); /* Semi-transparent black background */
+  display: flex; /* Use flexbox to center the modal content */
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+  z-index: 1000; /* Ensure the modal appears on top of other content */
+}
+
+/* Content container for the modal */
+.modal-content {
+  background: #fff; /* White background for the modal itself */
+  padding: 30px;
+  border-radius: 10px; /* Rounded corners */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); /* Soft shadow for depth */
+  text-align: center; /* Center text content inside the modal */
+  width: 90%; /* Take 90% width on smaller screens */
+  max-width: 400px; /* Max width for larger screens */
+  position: relative; /* Needed for positioning the close button */
+}
+
+/* Close button styling */
+.modal-close-btn {
+  position: absolute; /* Position relative to .modal-content */
+  top: 10px;
+  right: 10px;
+  background: none; /* No background */
+  border: none; /* No border */
+  font-size: 24px; /* Large font for the 'x' */
+  cursor: pointer; /* Indicate it's clickable */
+  color: #888; /* Grey color */
+  transition: color 0.2s ease; /* Smooth transition on hover */
+}
+
+.modal-close-btn:hover {
+  color: #333; /* Darker on hover */
+}
+
+/* Heading inside the modal */
+.modal-content h2 {
+  margin-bottom: 20px;
+  color: #21303e; /* Dark teal from your woodls logo */
+}
+
+/* Input fields styling */
+.modal-input {
+  width: calc(100% - 20px); /* Full width minus padding */
+  padding: 12px 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd; /* Light grey border */
+  border-radius: 5px; /* Rounded corners */
+  font-size: 16px;
+}
+
+.modal-input:focus {
+  outline: none; /* Remove default outline */
+  border-color: #4a785e; /* Muted green from woodls logo on focus */
+}
+
+/* Button styling inside the modal */
+.modal-button {
+  background-color: #21303e; /* Dark teal from woodls logo */
+  color: #fff; /* White text */
+  border: none; /* No border */
+  border-radius: 25px; /* Pill-shaped button */
+  padding: 12px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease; /* Smooth hover effect */
+  width: 100%; /* Full width */
+  margin-top: 10px;
+}
+
+.modal-button:hover {
+  background-color: #3b6b7a; /* Lighter blue-green from woodls logo on hover */
+}
+
+/* Message display styling (for success/error) */
+.modal-message {
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.modal-message.success-text {
+  color: #28a745; /* Green text */
+  background-color: #d4edda; /* Light green background */
+  border: 1px solid #c3e6cb; /* Green border */
+}
+
+.modal-message.error-text {
+  color: #dc3545; /* Red text */
+  background-color: #f8d7da; /* Light red background */
+  border: 1px solid #f5c6cb; /* Red border */
+}

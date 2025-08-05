@@ -1,0 +1,81 @@
+/* my-sensia-ui/src/index.css */
+
+/*
+  Updated color palette to match the 'woodls' logo's earthy tones.
+  - Primary Accent: #4CAF50 (Forest Green)
+  - Text & Headings: #333333 (Dark Charcoal)
+  - Background: #EDF7ED (Light, Fresh Green)
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* Define CSS variables for easier color management */
+  --primary-color: #4CAF50; /* New forest green for buttons */
+  --secondary-color: #A98C76; /* Existing warm tan */
+  --text-color: #333333; /* Dark charcoal for text */
+  --background-color: #EDF7ED; /* Light, fresh green for main background */
+  --light-gray: #f0f0f0; /* Lighter shade of gray */
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: var(--background-color); /* Updated main background color */
+  color: var(--text-color); /* Updated default text color */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-color); /* Ensure all headings use the new text color */
+}
+
+a {
+  text-decoration: none;
+  color: var(--text-color);
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--primary-color);
+}
+
+/* Global button styles for consistency */
+.primary-btn, .secondary-btn {
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.primary-btn {
+  background-color: var(--primary-color); /* Updated button color */
+  color: #fff;
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px);
+  background-color: #388E3C; /* Slightly darker hover state */
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.secondary-btn {
+  background-color: #fff;
+  color: var(--primary-color);
+  border: 2px solid var(--primary-color);
+}
+
+.secondary-btn:hover {
+  transform: translateY(-2px);
+  background-color: var(--primary-color);
+  color: #fff;
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+

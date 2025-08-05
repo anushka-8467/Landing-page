@@ -1,0 +1,117 @@
+/* my-sensia-ui/src/styles/buttons.css */
+
+/* --- Primary Button Style - The Main Call-to-Action --- */
+.primary-btn {
+  background-color: #4a785e; /* Muted green */
+  color: #fff;
+  border: none;
+  border-radius: 50px; /* Pill shape */
+  padding: 15px 35px;
+  font-size: 1.1em;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(74, 120, 94, 0.3);
+  transition: all 0.3s ease-in-out; /* Smooth transition for color and shadow */
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+
+.primary-btn:hover {
+  background-color: #3b6b7a; /* Changes color on hover */
+  transform: translateY(-4px);
+  box-shadow: 0 12px 20px rgba(74, 120, 94, 0.4);
+}
+
+.primary-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 5px rgba(74, 120, 94, 0.2);
+}
+
+
+/* --- Secondary Button Style - For Less Prominent Actions --- */
+.secondary-btn {
+  background-color: #21303e; /* Dark teal */
+  color: #fff;
+  border: none;
+  border-radius: 50px; /* Pill shape */
+  padding: 12px 25px;
+  font-size: 1em;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(33, 48, 62, 0.2);
+  transition: all 0.3s ease-in-out;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.secondary-btn:hover {
+  background-color: #3b6b7a; /* Changes color on hover */
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(33, 48, 62, 0.3);
+}
+
+
+/* --- Request Demo Button - A Standout Action --- */
+.request-demo-btn {
+  background-color: #3b6b7a; /* Blue-green */
+  color: #fff;
+  padding: 15px 30px;
+  border-radius: 50px; /* Pill shape */
+  font-size: 1.1em;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(59, 107, 122, 0.4);
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.request-demo-btn:hover {
+  background-color: #4a785e; /* Changes color on hover */
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(59, 107, 122, 0.5);
+}
+
+
+/* --- Header Buttons - The Nav Bar Actions --- */
+.header-right .log-in-btn {
+  background-color: transparent;
+  color: #21303e;
+  border: none;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+  text-decoration: none;
+}
+
+.header-right .log-in-btn:hover {
+  color: #3b6b7a; /* Changes color on hover */
+  font-weight: 600;
+}
+
+.header-right .sign-up-btn {
+  background-color: #21303e; /* Dark teal */
+  color: #fff;
+  border: none;
+  border-radius: 50px; /* Pill shape */
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 4px 8px rgba(33, 48, 62, 0.3);
+  transition: all 0.3s ease-in-out;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.header-right .sign-up-btn:hover {
+  background-color: #3b6b7a; /* Changes color on hover */
+  box-shadow: 0 6px 12px rgba(33, 48, 62, 0.4);
+  border-radius: 50px;
+
+}

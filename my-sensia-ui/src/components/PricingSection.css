@@ -1,0 +1,197 @@
+/* my-sensia-ui/src/components/PricingSection.css */
+
+.pricing-section {
+  background-color: var(--background-color); /* Updated background color */
+  padding: 60px 50px;
+  text-align: center;
+}
+
+.pricing-section h2 {
+  font-size: 2.5em;
+  color: var(--text-color); /* Updated heading color */
+  margin-bottom: 15px;
+}
+
+.pricing-intro {
+  font-size: 1.1em;
+  color: #6b6b6b; /* Muted gray for intro text */
+  margin-bottom: 40px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+  justify-content: center;
+}
+
+.pricing-card {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  border: 1px solid #eee;
+}
+
+.pricing-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.pricing-card.recommended {
+  border: 2px solid var(--primary-color); /* Updated border color */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  transform: scale(1.02);
+  position: relative;
+  z-index: 1;
+}
+
+.pricing-card.recommended::before {
+  content: none;
+}
+
+
+.pricing-card h3 {
+  font-size: 2em;
+  color: var(--text-color); /* Updated heading color */
+  margin-bottom: 15px;
+}
+
+.pricing-card .price {
+  font-size: 3em;
+  font-weight: 700;
+  color: var(--primary-color); /* Updated price color */
+  margin-bottom: 25px;
+  display: block;
+  align-items: baseline;
+  gap: 0;
+}
+
+.pricing-card .price span {
+  font-size: 0.5em;
+  color: #6b6b6b; /* Muted gray for text */
+  font-weight: 400;
+  margin-bottom: 0;
+}
+
+.pricing-card .features-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+  text-align: left;
+  width: 100%;
+  max-width: 250px;
+}
+
+.pricing-card .features-list li {
+  padding: 8px 0;
+  color: #555;
+  font-size: 1em;
+  border-bottom: 1px dashed #eee;
+}
+
+.pricing-card .features-list li:last-child {
+  border-bottom: none;
+}
+
+.pricing-card .features-list li::before {
+  content: '✓ ';
+  color: var(--primary-color); /* Updated checkmark color */
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.pricing-card .features-list li.unavailable {
+  color: #999;
+  text-decoration: line-through;
+}
+
+.pricing-card .features-list li.unavailable::before {
+  content: '✗ ';
+  color: #dc3545;
+}
+
+.pricing-card button {
+  margin-top: auto;
+  width: 80%;
+  padding: 12px 30px;
+  font-size: 1.1em;
+}
+
+/* New: Styling for the message display below pricing cards */
+.pricing-message {
+  margin-top: 30px;
+  padding: 15px 20px;
+  border-radius: 8px;
+  font-size: 1.1em;
+  font-weight: 500;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  animation: fadeIn 0.5s ease-out; /* Simple fade-in animation */
+}
+
+.pricing-message.success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.pricing-message.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.pricing-message.info {
+  background-color: #e2e3e5;
+  color: #383d41;
+  border: 1px solid #d6d8db;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .pricing-section {
+    padding: 40px 20px;
+  }
+
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .pricing-card {
+    padding: 30px;
+  }
+
+  .pricing-card.recommended {
+    transform: scale(1);
+  }
+
+  .pricing-card h3 {
+    font-size: 2em;
+  }
+
+  .pricing-card .price {
+    font-size: 3em;
+  }
+
+  .pricing-card .features-list {
+    margin-bottom: 30px;
+  }
+}

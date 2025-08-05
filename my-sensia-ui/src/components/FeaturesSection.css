@@ -1,0 +1,50 @@
+/* src/components/FeaturesSection.css */
+
+/* Features Section */
+.features-section {
+    background-color: var(--background-light); /* Light grey background for this section */
+    padding: 60px 0; /* Top/bottom padding */
+    font-size: 2.0em;
+}
+
+.features-grid {
+    display: grid; /* Use CSS Grid for the layout of features */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive columns */
+    gap: 30px; /* Space between grid items */
+    padding-top: 30px; /* Space below the hero section before features */
+}
+
+.feature-item {
+    background-color: #fff; /* White background for each feature box */
+    padding: 30px; /* Padding inside each feature box */
+    border-radius: 8px; /* Rounded corners for feature boxes */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* Subtle shadow for depth */
+    text-align: center; /* Center text and icons within the box */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover effects */
+}
+
+.feature-item:hover {
+    transform: translateY(-5px); /* Lift the box slightly on hover */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12); /* More pronounced shadow on hover */
+}
+
+.feature-icon {
+    font-size: 2.0em; /* Large icon size */
+    color: var(--primary-color); /* Icon color matches primary accent */
+    margin-bottom: 20px; /* Space below the icon */
+}
+
+.feature-item h3 {
+    font-family: 'Montserrat', sans-serif; /* Heading font for feature titles */
+    font-size: 1.0em; /* Larger font size for feature titles */
+    font-weight: 600; /* Bold font weight */
+    color: var(--secondary-color); /* Secondary color for titles */
+    margin-top: 15px; /* Space above title */
+    margin-bottom: 10px; /* Space below title */
+}
+
+.feature-item p {
+    font-size: 0.95em; /* Slightly smaller text for descriptions */
+    color: var(--text-light); /* Lighter text color for descriptions */
+    line-height: 1.6; /* Good line height for readability */
+}
